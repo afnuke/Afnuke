@@ -4,7 +4,7 @@
 
 I build apps that drag the truth into the light — real numbers, straight from the source, no spin. Everything below is free.
 
-### 🎃 Out now — Halloween Family Feud
+### 🎃 Halloween Family Feud
 
 The game show, haunted. Shout your answers out loud, your host Jack is listening — three strikes and you're playing for your **life**. Built and shipped in one day, on a phone.
 
@@ -12,8 +12,9 @@ The game show, haunted. Shout your answers out loud, your host Jack is listening
 
 ### The Ground Truths series
 
-- **GroundTruth** — *Profit per worker per year.* Walk near a store; see what its parent company really makes per worker, from audited SEC filings. (In closed testing on Google Play.)
-- **CEO Ratio** — *Owner vs. employee pay.* The CEO-to-worker pay ratio from companies' own proxy filings. At Starbucks: **6,666 to 1**. (In development.)
+- **GroundTruth** — *Profit per worker per year.* Walk near a store; see what its parent company really makes per worker, from audited SEC filings.
+- **CEO Ratio** — *Owner vs. employee pay.* The CEO-to-worker pay ratio from companies' own proxy filings. At Starbucks: **6,666 to 1**.
+- **City on Trial** — *Cities, from their own audited books.* Volume Two: 182 cities in the dock — bonded debt, budgets, and payrolls presented as exhibits.
 - **864 Real Feel** — Weather made simple: real feel below the temp means it'll feel cool; above it means warm. Out now — free download: github.com/afnuke/864-real-feel
 
 **The showcase page — every app, one place:** [afnuke.github.io/groundtruth-privacy/hub](https://afnuke.github.io/groundtruth-privacy/hub/)
@@ -24,4 +25,4 @@ Designed at a motel desk in Greenville, built between a phone and a Dell worksta
 
 📫 afnuke@gmail.com
 
-© 2026 Afnuke · Built in AI collaboration
+Built by Bryan Lee (Afnuke), in AI collaboration. © 2026 Afnuke.
